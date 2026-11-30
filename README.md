@@ -2,7 +2,7 @@
 
 * **Live Web App:** `vockapp.com`
 * **X (Twitter):** `@vockapp`
-* **Product Hunt:** `://producthunt.com`
+* **Product Hunt:** `https://producthunt.com/products/vock`
 
 ---
 
